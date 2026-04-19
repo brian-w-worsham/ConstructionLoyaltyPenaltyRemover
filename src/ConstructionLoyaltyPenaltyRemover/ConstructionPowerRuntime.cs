@@ -74,7 +74,7 @@ namespace ConstructionLoyaltyPenaltyRemover
             return loyalty > 25f;
         }
 
-        private static int CalculateDailyConstructionPowerInternal(DefaultBuildingConstructionModel model, Town town, ref ExplainedNumber result, bool omitBoost)
+        internal static int CalculateDailyConstructionPowerInternal(DefaultBuildingConstructionModel model, Town town, ref ExplainedNumber result, bool omitBoost)
         {
             float prosperityContribution = town.Prosperity * 0.01f;
             result.Add(prosperityContribution, TryFindText("str_prosperity", "Prosperity"));
